@@ -1,10 +1,10 @@
 {
-  "projectId": "io26-keynote-demo",
-  "appId": "",
-  "apiKey": "",
-  "authDomain": "",
-  "storageBucket": "",
-  "messagingSenderId": "",
-  "measurementId": ""
+  "apiKey": "AIzaSyBGriamwUPVAi9b2EGGfAxuRpu6w-6dSdc",
+  "authDomain": "p-20260611-a.firebaseapp.com",
+  "projectId": "p-20260611-a",
+  "storageBucket": "p-20260611-a.firebasestorage.app",
+  "messagingSenderId": "271325262604",
+  "appId": "1:271325262604:web:d66a7667d3e12b0b23cf29",
+  "firestoreDatabaseId": "(default)"
 }
 
